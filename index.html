@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simple Life Blog</title>
+    <meta name="description" content="A clean, elegant blog demo inspired by the provided design.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="hero" role="banner" aria-label="封面横幅">
+        <div class="hero__media" aria-hidden="true"></div>
+        <div class="container hero__content">
+            <h1 class="hero__title">
+                <span>Live Simple,</span>
+                <span>Feel Every Moment.</span>
+            </h1>
+        </div>
+    </header>
+
+    <main id="main" class="container" role="main">
+        <section class="section" aria-labelledby="featured-heading">
+            <h2 id="featured-heading" class="section__title">Featured Articles</h2>
+
+            <div class="grid grid--3">
+                <article class="card" tabindex="0">
+                    <a class="card__link" href="#"></a>
+                    <figure class="card__media">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop" alt="Pacific coast trail">
+                    </figure>
+                    <div class="card__body">
+                        <p class="eyebrow">TRAVEL</p>
+                        <h3 class="card__title">Exploring the Hidden Trails of the Pacific Coast</h3>
+                        <p class="meta">August 22, 2023</p>
+                    </div>
+                </article>
+
+                <article class="card" tabindex="0">
+                    <a class="card__link" href="#"></a>
+                    <figure class="card__media">
+                        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1600&auto=format&fit=crop" alt="Minimalist bedroom">
+                    </figure>
+                    <div class="card__body">
+                        <p class="eyebrow">LIFESTYLE</p>
+                        <h3 class="card__title">A Guide to Minimalist Living</h3>
+                        <p class="meta">July 14, 2023</p>
+                    </div>
+                </article>
+
+                <article class="card" tabindex="0">
+                    <a class="card__link" href="#"></a>
+                    <figure class="card__media">
+                        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600&auto=format&fit=crop" alt="Sunset beach with bike">
+                    </figure>
+                    <div class="card__body">
+                        <p class="eyebrow">DIARY</p>
+                        <h3 class="card__title">Unforgettable Summer Adventures</h3>
+                        <p class="meta">June 8, 2023</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="latest-heading">
+            <h2 id="latest-heading" class="section__title">Latest Articles</h2>
+
+            <div class="list">
+                <article class="list-item">
+                    <a class="list-item__link" href="#" aria-label="The Art of Road Trips: Tips for an Engaging Journey"></a>
+                    <figure class="thumb">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop" alt="Road trip car on a bridge">
+                    </figure>
+                    <div class="list-item__body">
+                        <p class="eyebrow">TRAVEL</p>
+                        <h3 class="list-item__title">The Art of Road Trips: Tips for an Engaging Journey</h3>
+                        <p class="meta">September 1, 2023</p>
+                    </div>
+                </article>
+
+                <article class="list-item">
+                    <a class="list-item__link" href="#" aria-label="Capturing the Beauty of Everyday Life"></a>
+                    <figure class="thumb">
+                        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=800&auto=format&fit=crop" alt="Camera and coffee on table">
+                    </figure>
+                    <div class="list-item__body">
+                        <p class="eyebrow">PHOTOGRAPHY</p>
+                        <h3 class="list-item__title">Capturing the Beauty of Everyday Life</h3>
+                        <p class="meta">August 5, 2023</p>
+                    </div>
+                </article>
+
+                <article class="list-item">
+                    <a class="list-item__link" href="#" aria-label="A Year in Review: Reflecting on Life’s"></a>
+                    <figure class="thumb">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Person by the sea">
+                    </figure>
+                    <div class="list-item__body">
+                        <p class="eyebrow">DIARY</p>
+                        <h3 class="list-item__title">A Year in Review: Reflecting on Life’s</h3>
+                        <p class="meta">June 13, 2023</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© <span id="year"></span> Simple Life Blog · Inspired by a minimal aesthetic</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+

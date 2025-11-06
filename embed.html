@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Embed · Simple Life Blog</title>
+    <style>
+      html,body{height:100%;margin:0}
+      body{background:transparent}
+      .wrap{min-height:100%;display:flex;align-items:stretch}
+      iframe{border:0;width:100%;flex:1;display:block}
+    </style>
+</head>
+<body>
+  <div class="wrap">
+    <iframe id="blogFrame" src="index.html" title="Simple Life Blog"></iframe>
+  </div>
+
+  <script>
+    // 允许通过 embed.html?src=xxx 指定嵌入页面
+    (function(){
+      var params = new URLSearchParams(location.search);
+      var src = params.get('src');
+      if(src){
+        try{ document.getElementById('blogFrame').src = src; }catch(e){}
+      }
+    })();
+
+    // 同源自动高度：使本页面在被第三方(如飞书)以 iframe 打开时无内滚动
+    (function autoResize(){
+      var frame = document.getElementById('blogFrame');
+      function resize(){
+        try{
+          var doc = frame.contentDocument || frame.contentWindow.document;
+          var h = Math.max(doc.body.scrollHeight, doc.documentElement.scrollHeight);
+          // 将 embed.html 的高度撑到子页面内容高度
+          document.documentElement.style.height = h + 'px';
+          document.body.style.height = h + 'px';
+          frame.style.height = h + 'px';
+        }catch(e){ /* 若跨域则忽略 */ }
+      }
+      frame.addEventListener('load', resize);
+      // 轮询以适应图片加载后的高度变化
+      setInterval(resize, 500);
+    })();
+  </script>
+</body>
+</html>
+
+
