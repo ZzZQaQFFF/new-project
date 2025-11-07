@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Article · Simple Life Blog</title>
+    <meta name="description" content="Read the full article on Simple Life Blog">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="article-header" role="banner">
+        <div class="container">
+            <a href="index.html" class="back-link" id="backLink">← 返回首页</a>
+        </div>
+    </header>
+
+    <main id="main" class="container article-main" role="main">
+        <article class="article-content" id="articleContent">
+            <!-- 文章内容将通过 JavaScript 动态加载 -->
+            <div class="loading">加载中...</div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© <span id="year"></span> Simple Life Blog · Inspired by a minimal aesthetic</p>
+        </div>
+    </footer>
+
+    <script src="article.js"></script>
+</body>
+</html>
+

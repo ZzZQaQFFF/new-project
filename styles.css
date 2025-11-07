@@ -72,6 +72,31 @@ body{
 .footer{margin-top:64px;border-top:1px solid var(--border);background:#f9fafb}
 .footer__inner{padding:22px 0;color:var(--muted);font-size:14px}
 
+/* Article Page Styles */
+.article-header{padding:24px 0;border-bottom:1px solid var(--border);background:#fff}
+.back-link{color:var(--text);text-decoration:none;font-size:14px;display:inline-flex;align-items:center;transition:color .2s}
+.back-link:hover{color:var(--muted)}
+.article-main{padding:40px 0}
+.article-content{max-width:800px;margin:0 auto}
+.article-hero{position:relative;min-height:400px;display:flex;align-items:flex-end;background-size:cover;background-position:center;border-radius:12px;overflow:hidden;margin-bottom:48px}
+.article-hero__content{padding:48px 32px;color:#fff;width:100%}
+.article-hero .eyebrow{color:rgba(255,255,255,.9);margin-bottom:12px}
+.article-title{font-family:"Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;font-size:clamp(32px, 5vw, 48px);line-height:1.2;margin:0 0 12px;color:#fff;font-weight:600}
+.article-meta{color:rgba(255,255,255,.8);margin:0;font-size:14px}
+.article-body{padding:0 24px}
+.article-body p{font-size:18px;line-height:1.8;margin:0 0 24px;color:var(--text)}
+.article-body h2{font-family:"Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;font-size:32px;line-height:1.3;margin:48px 0 24px;color:var(--accent);font-weight:600}
+.article-body h2:first-of-type{margin-top:0}
+.loading,.error{text-align:center;padding:60px 24px;color:var(--muted)}
+
+@media (max-width: 720px){
+  .article-hero{min-height:300px;margin-bottom:32px}
+  .article-hero__content{padding:32px 24px}
+  .article-body{padding:0 16px}
+  .article-body p{font-size:16px}
+  .article-body h2{font-size:26px;margin:36px 0 20px}
+}
+
 /* Responsive */
 @media (max-width: 1024px){
   .grid--3{grid-template-columns:repeat(2, 1fr)}
